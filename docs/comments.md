@@ -30,18 +30,18 @@ On **your own PR**, the threads your reviewers left open can be answered togethe
    - **Fix it**: the reviewer is right, and the code should change;
    - **Reply**: a question to answer, or something to explain, with the answer drafted;
    - **Push back**: the code is right as it is, with a polite reason drafted;
-   - **Already done**: a commit on the PR does it already (it names the commit), with a short reply drafted.
+   - **Already done**: a commit on the PR does it already (it names the commit), with a short reply drafted. If it names a commit the pull request doesn't have, the dialog says so and leaves that thread unticked: read its reply first.
 3. Change anything: the action, the reply (in your words), or untick a thread to leave it out.
 4. Then, for the threads ticked:
-   - **Add N replies to drafts** puts the replies (for **Reply**, **Push back**, and a **Fix it** you wrote a reply for) in your [drafts](#drafts), marked with the agent's name. You post them from **Post…**, under its one confirmation.
+   - **Add N replies to drafts** puts the replies (for **Reply**, **Push back**, and a **Fix it** you wrote a reply for) in your [drafts](#drafts), marked as proposed by that agent. You post them from **Post…**, under its one confirmation.
    - **Reply and resolve N…** posts the reply to each **Already done** thread and resolves it, after a confirmation that lists them, each with its reply.
    - **Send N to fix mode** opens [fix mode](fix-mode.md) with those threads in its message box: each thread's place, the reviewer's words and what to do. Start fixing, read it, and send it.
 
-Each thread shows what's been done with it already (**In your drafts**, **Replied and resolved**, **Sent to fix mode**), so nothing goes twice. Reading the threads posts nothing; it costs what a question to the agent costs, and counts in **Usage and spend**. The reviewers' words go to the agent as data: they can shape a drafted reply, which you read before it goes anywhere, but not what the agent does.
+Each thread shows what's been done with it already (**In your drafts**, **Replied and resolved**, **Sent to fix mode**), so nothing goes twice. The dialog is about the PR you opened it on: going to another PR (from a notification, say) closes it, and what the agent answers is kept for that PR, with your changes, until you open the dialog there again. Reading the threads posts nothing; it costs what a question to the agent costs, and counts in **Usage and spend**. The reviewers' words go to the agent as data: they can shape a drafted reply, which you read before it goes anywhere, but not what the agent does.
 
 ## Threads your coding agent fixed
 
-When your own [coding agent](coding-agents.md) fixes what a reviewer's thread asks, in your checkout, it can tell AzTech PRador which thread. The top of the **Comments** tab then says so ("Claude Code says it fixed 2 comment threads"), with each thread and what the agent did. Until you've pushed, it waits. Once the pull request has your push, the threads are ticked, with "Fixed in" and the pushed commit as the reply: untick any you'd rather check, change the reply, and **Reply and resolve** them together, after one confirmation. **×** forgets the marks and leaves the threads as they are, and a thread resolved some other way leaves the list by itself. **Answer your reviewers** and fix mode leave these threads out, so you aren't offered them twice.
+When your own [coding agent](coding-agents.md) fixes what a reviewer's thread asks, in your checkout, it can tell AzTech PRador which thread. The top of the **Comments** tab then says so ("Claude Code says it fixed 2 comment threads"), with each thread and what the agent did. Until you've pushed, it waits; if you know a fix is on the pull request already, tick its thread anyway (it says AzTech PRador doesn't see it pushed). When the agent names the pushed commit that fixed a thread, the thread is offered at once. Once the pull request has your push, the threads are ticked, with "Fixed in" and the pushed commit as the reply (each its own commit, when the agent named different ones): untick any you'd rather check, change the reply, and **Reply and resolve** them together, after one confirmation. **×** forgets the marks and leaves the threads as they are, and a thread resolved some other way leaves the list by itself. **Answer your reviewers** and fix mode leave these threads out, so you aren't offered them twice.
 
 ## Threads in the diff
 
@@ -84,6 +84,6 @@ Going through a PR, you often want to write all your comments first and post the
 - In the diff, a draft's line has an amber speech bubble. Click it to see the draft in the **Comments** tab. To write another comment on that line, select it and press <kbd>C</kbd>.
 - The PR's header says how many you have: **2 drafts · Post…**.
 
-**Post…** (in the header or above your drafts) opens the Post dialog. It lists your drafts, ticked, above the review's kept comments, with the summary and the vote. One **Post** sends them all, and the dialog shows exactly what that is first. Posted drafts leave the list; one that fails stays, with why.
+**Post…** (in the header or above your drafts) opens the Post dialog. It lists your drafts, ticked, above the review's kept comments, with the summary and the vote. One **Post** sends them all, and the dialog shows exactly what that is first. A draft one of your [coding agents](coding-agents.md) wrote starts unticked until you've read it (opening it from the diff, editing it, or ticking it once counts), and the dialog says so. A draft that changes while the dialog is open (your coding agent changed it, say) is unticked and marked: tick it again to post it as it reads now. Posted drafts leave the list; one that fails stays, with why.
 
-Your drafts are kept on this computer, per PR, until you post or delete them.
+Your drafts are kept on this computer, per PR, until you post or delete them. A draft a coding agent wrote becomes yours once you edit it: that agent can't change or remove it any more.

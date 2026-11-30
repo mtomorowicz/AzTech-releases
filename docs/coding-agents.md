@@ -34,9 +34,9 @@ It's off until you turn it on, and your agent writes nothing to Azure DevOps or 
 | `get_review_findings` | The latest finished AzTech review by each agent: its summary and the findings still open, with their lines and suggested fixes. One covered by another finding's posted comment isn't open on its own: it's left out and counted, and when your agent asks for the done ones too, it's listed with the posted finding to fix instead. It says when a newer review is running or failed, and when the pull request has been pushed to since. Your agent can ask it to wait for a review that's running, so it gets the findings as soon as they're there |
 | `add_draft_comment` | A comment in **your drafts**: on lines of a changed file, on the whole pull request, or a reply to a thread. Asked for again (after a timeout, say), it isn't added twice |
 | `list_drafts` | The drafts waiting on a pull request, yours too, each saying who wrote it and where it goes, so your agent doesn't answer a thread you've answered |
-| `update_draft` | Changes or removes a draft that agent added. Yours, and other agents', it leaves alone |
+| `update_draft` | Changes or removes a draft that agent added, until you edit it. Yours, other agents', and replies you added from **Answer your reviewers**, it leaves alone |
 | `mark_finding_fixed` | Marks a finding fixed in AzTech, or takes back a mark that agent set. For a covered finding it names the posted one to mark |
-| `mark_thread_fixed` | Tells AzTech the agent fixed what a reviewer's comment thread asks. Nothing is written to the thread: once you've pushed, the **Comments** tab offers to reply to it and resolve it |
+| `mark_thread_fixed` | Tells AzTech the agent fixed what a reviewer's comment thread asks. Nothing is written to the thread: once you've pushed, the **Comments** tab offers to reply to it and resolve it. If the agent names the pushed commit that fixed it (one of the pull request's commits), it's offered at once |
 | `start_review` | Starts an AzTech review of what's pushed, only if you allowed that client to |
 | `start_branch_review` | Reviews the branch you're working on before it has a pull request, as **Review a branch before its PR** does, in the checkout you linked for that repository. Only if you allowed that client to start reviews |
 | `get_branch_review` | That review's summary and findings, waiting for it if it's still running |
@@ -89,7 +89,7 @@ Things to try:
 ## If it doesn't connect
 
 - **AzTech PRador must be running.** In the tray counts.
-- **"Port … is in use by another program"**: type another port and click **Use port …**. An agent the app added (it says **Set up**) is given the new address: start it again. Connect any other again, with the settings **Connect…** shows.
+- **"Port … is in use by another program"**: type another port and click **Use port …**. That program may have been sent your agents' tokens as they started, so every client gets a new token with the new port. An agent the app added (it says **Set up**) is given the new address and token: start it again. Connect any other again, with the settings **Connect…** shows.
 - **Your agent says the token is unknown**: it was replaced or the client removed. **Add to …** again, or run the new command.
 - **The Add to … button is greyed out**: for Claude Code, its command isn't on this computer (or not on its PATH): run the command shown where it is installed. For a Copilot, it hasn't run on this computer yet: start it once (in an IDE, open Copilot Chat) and open **Connect…** again, or add the settings shown yourself.
 - **"… isn't JSON the app can read, so it's left as it is"**: the Copilot's list of MCP servers has a mistake in it. Put it right (the message names the file), or add the settings shown yourself.
