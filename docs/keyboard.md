@@ -1,6 +1,6 @@
 # Keyboard
 
-Shortcuts work when you're not typing in a box.
+Shortcuts work when you're not typing in a box, and not while a menu, a dialog or Settings is open.
 
 ## Everywhere
 
@@ -31,8 +31,8 @@ In a dialog, <kbd>Esc</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd> work after you 
 |---|---|
 | <kbd>R</kbd> | Start a review |
 | <kbd>Esc</kbd> | Closes what's open. Anything typed and not yet sent or saved (a comment, a reply, a question, an edit, a message) is asked about first; while a review runs, asks whether to stop it (the **Cancel** button stops it at once) |
-| <kbd>J</kbd> / <kbd>K</kbd> | Next / previous finding |
-| <kbd>A</kbd> / <kbd>E</kbd> / <kbd>D</kbd> | Keep / edit / dismiss the finding |
+| <kbd>J</kbd> / <kbd>K</kbd> | Next / previous finding (with the findings list on screen) |
+| <kbd>A</kbd> / <kbd>E</kbd> / <kbd>D</kbd> | Keep / edit / dismiss the highlighted finding; after a dismiss, the next one is highlighted |
 | <kbd>O</kbd> | Roll the finding up to one line, or open it (<kbd>Shift</kbd>+<kbd>O</kbd>: all of them) |
 | <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> | Layout: the diff, both side by side, the panel |
 | <kbd>F</kbd> | Show or hide the file list |

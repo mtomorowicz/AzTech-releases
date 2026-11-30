@@ -53,7 +53,7 @@ A long list (a big GitHub organization's, say) shows its newest PRs first, with 
 
 The list is re-read every minute. You can change that with **Auto-refresh PR list** in Settings → **General**, under **Refresh and budget**, or turn it off (0). Builds come with it every few minutes, and more often while one is queued or running.
 
-When the PR you have open changes, it updates in place: title, description, votes, builds and comments. New commits bring the diff along, with the same file open at the same place. If you're typing a comment in the diff, the new commits wait: the header says **New commits · Show them**. When it leaves the list because it was completed or abandoned (auto-complete went through, say, or someone else merged it), it stays on screen, and its header says what became of it.
+When the PR you have open changes, it updates in place: title, description, votes, builds and comments. New commits bring the diff along, with the same file open at the same place. If you're writing a comment in the diff (or one is set aside with its file), the new commits wait: the header says **New commits · Show them**. Shown, your comment stays: pick its lines again on the new version, and it moves there. When it leaves the list because it was completed or abandoned (auto-complete went through, say, or someone else merged it), it stays on screen, and its header says what became of it.
 
 The app also catches up when your machine wakes, when the network comes back, and when you come back to the window. <kbd>F5</kbd> refreshes now.
 
@@ -154,7 +154,7 @@ The **Notes** tab of the review panel on the right, after **Comments**, is a pag
 
 ### In a window of its own
 
-The pop-out button in the header moves the PR into a window of its own, with its diff, review, comments and votes. Put it on another screen and keep working on other PRs in the main window. **Pin back** brings it back to the main window.
+The pop-out button in the header moves the PR into a window of its own, with its diff, review, comments and votes. Put it on another screen and keep working on other PRs in the main window. **Pin back** brings it back to the main window. If you're writing something on the PR, both ask first: it stays in the window it was written in.
 
 ### Text size
 

@@ -60,6 +60,8 @@ On GitHub, a thread on code that has changed since shows with its file, not on a
 2. Write the comment. To propose a fix, click **Suggest a change** above the box: the lines go in as a suggested change, exactly as they are now. Edit them into what they should read, and the author applies your version with one click on Azure DevOps or GitHub. It's offered on new code only (deleted code can't be changed).
 3. Post it, and confirm. The comment lands on the same lines in Azure DevOps or GitHub.
 
+On GitHub, a comment can only go on lines GitHub's own diff shows: the changed lines with three lines around them. The app's diff shows a little more (and **Whole file** shows everything), so on those other lines the box says the comment goes on the pull request instead, starting with the file and line it's about, and the confirmation says so too. There's no **Suggest a change** there: GitHub would have nothing to apply it to.
+
 You can comment on new code and, side by side, on deleted lines. Lines you pick on the old side that the PR didn't change go on the new code, at their new line numbers.
 
 Or click **Add to drafts** to post it later, with your other comments: see [Drafts](#drafts).
@@ -75,6 +77,12 @@ Every comment and reply box takes Markdown:
 - **Saved replies** puts one of your saved replies in the box. To save one, write it, then **Saved replies** → **Save this as a reply**. **Manage…** (Settings → **Saved replies**, or <kbd>Ctrl</kbd>+<kbd>K</kbd> → "Saved replies…") renames, reorders and deletes them. You can keep 50.
 
 <kbd>Ctrl</kbd>+<kbd>Enter</kbd> posts (after the confirmation, as always) and <kbd>Esc</kbd> cancels.
+
+What you type isn't lost when you look elsewhere. A comment, a reply, an edit or a question stays as you left it while you open another file, go to Settings (**Manage…** included) and back, look at another PR and come back, or switch tabs; it goes when you post it, save it, or discard it. A comment box in the diff comes back with its file (the file list marks a file with one, with a pencil). If new commits arrive while you're writing one, they wait for you (**New commits · Show them**); when you show them, the box stays, and a note under the diff asks you to pick its lines again on the new version: select them and press <kbd>C</kbd>, or click a line's **+**, and the box moves there with your text. Popping a PR out into its own window, or pinning it back, asks first when you're writing something on it: the other window can't take it along.
+
+**Use as reply** (from an agent's answer) puts the answer after a reply you're already writing, never in place of it.
+
+If two people on the PR have the same name, typing it after **@** mentions nobody until you pick one of them from the list: the box says so. The one you picked is remembered for that name.
 
 ## Drafts
 
