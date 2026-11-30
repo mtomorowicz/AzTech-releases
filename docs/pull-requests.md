@@ -41,7 +41,9 @@ You can type the same filters in the search box, with suggestions as you go:
 | `label:needs-qa` | PRs with that label (on Azure DevOps, a tag); `label:team-*` for any starting so |
 | `-is:draft` | a `-` in front leaves them out |
 
-Each tab keeps its own filters, and they're remembered when you restart. When the filters hide every PR, the list says how many are hidden and offers **Clear filters**.
+Each tab keeps its own filters, and they're remembered when you restart. When the filters hide every PR, the list says how many are hidden and offers **Clear filters**; with Azure DevOps and GitHub both listed, each section says so for its own. When the repository you picked has none in the tab while others have, the list says how many are elsewhere and offers **Show all repositories**.
+
+Typing a PR's number finds it, as either site writes it: `!482` or `#482`.
 
 A PR's **labels** (Azure DevOps calls them tags) show on its row, the first three, and in its header. Click one in the header to list the PRs that have it. Words you type in the search box find labels too.
 
