@@ -4,7 +4,7 @@ You reviewed a PR, the author pushed fixes, and you want to know if they're righ
 
 1. Open the PR. The review's summary says how many **new iterations** were pushed since the review (on GitHub, each new commit counts as one).
 2. Click **Review new changes**.
-   The agent reviews only what changed since its review. Your decisions carry over: kept stays kept, dismissed stays dismissed. Findings the push fixed are marked **resolved**, and new ones are added.
+   The agent reviews only what changed since its review. Your decisions carry over: kept stays kept, dismissed stays dismissed. Findings the push fixed are marked **resolved**, and new ones are added. An earlier finding moves with its code (lines added above it move it down); when the push changed its lines and the agent doesn't say where it is now, it's no longer on lines and is posted as a comment naming its file.
 3. Go through the new findings and post as usual.
 
 **Full re-review** instead starts again from scratch, as if there had been no review.
