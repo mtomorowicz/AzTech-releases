@@ -76,6 +76,9 @@ Your branch and the PR's each have commits the other doesn't: it says how many. 
 **Start anyway is ticked, and Start fixing still can't be pressed**
 **Start anyway** covers only uncommitted changes. Whatever is in red under **Your checkout** has to be sorted out first; the line beside **Start fixing** says what it's waiting for.
 
+**"A rebase is in progress in the folder" (or a merge, a cherry-pick, a revert)**
+Git is in the middle of something in your clone. Finish it or abort it in your git tool, then press <kbd>F5</kbd>. The Commit dialog waits for the same, and for your folder to be back on the PR's branch.
+
 **"This folder is a clone of …, not of …"**
 Link the clone of the PR's repository: **Change…** next to the folder.
 
