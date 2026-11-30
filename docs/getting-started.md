@@ -26,7 +26,7 @@ The app signs in through these tools. It stores no Azure DevOps password or toke
 
 The first time it starts, the app opens Settings and asks where your pull requests are. Set up Azure DevOps, GitHub, or both:
 
-- **Azure DevOps**: enter your **Organization** (its name, or `https://dev.azure.com/<your-org>`) and click **Test connection**. Then pick the **Project** from the list (type to narrow it down), or type its name. If `az` isn't signed in yet, the app says so, with the command to run: `az login`.
+- **Azure DevOps**: enter your **Organization** (its name, `https://dev.azure.com/<your-org>` or `https://<your-org>.visualstudio.com`) and click **Test connection**. The app sends your Azure DevOps sign-in to those addresses only: any other is refused, and one saved by an earlier version that isn't one of them is shown in red, with why, until you enter it again. Then pick the **Project** from the list (type to narrow it down), or type its name. If `az` isn't signed in yet, the app says so, with the command to run: `az login`.
 - **GitHub**: click **Check GitHub**, then pick an **Organization** (or your own account). The app uses your `gh` sign-in. For GitHub Enterprise, set the host there first.
 
 Set up an agent (below), then click **Continue**.

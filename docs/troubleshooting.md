@@ -5,6 +5,11 @@
 **"Azure CLI is not signed in"**
 Run `az login` in a terminal, then retry. If your organization is in another tenant than your default one, the message shows the command with the tenant (`az login --tenant …`). You can also set the tenant in Settings → Azure DevOps.
 
+While the sign-in keeps failing (or Azure DevOps keeps refusing the account `az` is signed in with), the app checks it again after a minute, then 5, 15 and 60 minutes, instead of asking `az` on every request. **Check sign-in** in Settings, or coming back to the app's window, checks at once.
+
+**Posting to GitHub: "You have a pending review on GitHub"**
+You started a review on github.com and didn't submit it, and GitHub takes no other review of yours on that PR until you do. Submit or discard it there, then post again: nothing was posted.
+
 **"GitHub CLI is not signed in"**
 Run `gh auth login` in a terminal (for GitHub Enterprise, with `--hostname` and your host), then retry.
 
