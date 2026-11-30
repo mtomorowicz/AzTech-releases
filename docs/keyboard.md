@@ -12,6 +12,19 @@ Shortcuts work when you're not typing in a box.
 
 In a PR's own window (popped out), <kbd>Ctrl</kbd>+<kbd>K</kbd> and <kbd>Ctrl</kbd>+<kbd>B</kbd> do nothing, and <kbd>F5</kbd> reads that PR again.
 
+## Menus, pop-ups and dialogs
+
+A menu or pop-up (the provider and project menus in the title bar, the PR list's filters and repositories, a review's options) takes the keyboard as it opens: on the current choice, or its search box.
+
+| Keys | Does |
+|---|---|
+| <kbd>↑</kbd> / <kbd>↓</kbd> | The previous / next choice (from the search box: into the list) |
+| <kbd>Home</kbd> / <kbd>End</kbd> | The first / last choice |
+| <kbd>Tab</kbd> | The next control in it: Tab stays in the menu until it closes |
+| <kbd>Esc</kbd> | Closes it, back on the button that opened it |
+
+In a dialog, <kbd>Esc</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd> work after you select some of its text too. <kbd>Tab</kbd> to a button shows its tooltip, as resting the pointer on it does.
+
 ## A pull request
 
 | Keys | Does |

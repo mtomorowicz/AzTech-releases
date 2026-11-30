@@ -55,7 +55,9 @@ Each agent needs its runtime, about 40–110 MB, downloaded once and kept: Claud
 
 ## Appearance
 
-Settings → **General** → **Appearance** picks the look. **Theme** is **Dark**, **Light** or **Same as Windows**, which follows Windows' light or dark mode as it changes. **Colours told apart with colour blindness** swaps the colours that carry meaning for ones that stay distinct with the common kinds of colour blindness: added lines in blue and removed ones in orange, bluish green for good, orange for a warning, vermilion for danger, and a finding's severity from vermilion through orange and yellow to sky blue. The words stay the same everywhere, so nothing is said by colour alone. What you pick shows at once, in every window; **Save changes** keeps it, and **Cancel** or **Discard** puts the saved look back.
+Settings → **General** → **Appearance** picks the look. **Theme** is **Dark**, **Light** or **Same as Windows**, which follows Windows' light or dark mode as it changes. **Colours told apart with colour blindness** swaps the colours that carry meaning for ones that stay distinct with the common kinds of colour blindness: added lines in blue and removed ones in orange, bluish green for good, orange for a warning, vermilion for danger, and a finding's severity from vermilion through orange and yellow to sky blue. The words stay the same everywhere, so nothing is said by colour alone. In every look, text stands out from what it's on by a contrast of at least 4.5 to 1. What you pick shows at once, in every window; **Save changes** keeps it, and **Cancel** or **Discard** puts the saved look back.
+
+With Windows' **Animation effects** off (Settings → Accessibility → Visual effects), the app doesn't animate either: menus and dialogs appear at once, placeholders don't shimmer, and it jumps to a finding instead of scrolling there.
 
 ## Your first review
 
