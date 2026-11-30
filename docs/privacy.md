@@ -34,7 +34,7 @@ The app cleans up on its own:
 
 - a PR's checkout goes when the PR is completed or abandoned, or after 7 days unused;
 - a repository's clone goes after 30 days unused;
-- the saved reviews of a closed PR go once they're 90 days old;
+- the saved reviews of a closed PR go once they're 90 days old, unless you pinned one of them;
 - the files you've attached to a PR go 90 days after one was last added or a review last read them.
 
 **Local repo cache**, in Settings → **General**, under **Refresh and budget**, shows how much space the clones and checkouts take. **Clear everything** deletes them all now; they come back on the next review.
