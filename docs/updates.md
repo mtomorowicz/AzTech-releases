@@ -1,6 +1,6 @@
 # Updates
 
-The app checks for a new version when it starts and every six hours. When there is one, it downloads it in the background, checks it's exactly the file that was released (its SHA-512 checksum), and says so. Then:
+The app checks for a new version when it starts and every six hours. When there is one, it downloads it in the background, checks it's exactly the file that was released (its SHA-512 checksum), and says so. A download that gets nowhere for 10 minutes is given up, and the next check starts it again. Then:
 
 - **Restart now** in the message (or **Restart to update** in the title bar, or in Settings → **About**) installs it straight away, or
 - it installs the next time you quit the app. Closing the window keeps the app in the tray, so quit from there: right-click the tray icon → **Quit AzTech PRador**.

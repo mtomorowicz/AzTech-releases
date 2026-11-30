@@ -197,7 +197,7 @@ Set a **Monthly AI budget** in Settings → **General**, under **Refresh and bud
 
 A provider you set up but aren't showing in the list (the other one is selected, not both) is listed too, with a note saying so; its figures appear as the app uses it.
 
-Reading Copilot's starts it for a moment, without a prompt: it costs nothing. OpenCode's providers don't report limits. The bell warns when one passes your level: see [Notifications](notifications.md).
+Reading Copilot's starts it for a moment, without a prompt: it costs nothing. It's read when Usage and spend opens and shortly after the app used Copilot, never while the app sits idle in the tray. OpenCode's providers don't report limits. The bell warns when one passes your level: see [Notifications](notifications.md).
 
 ## Export
 
