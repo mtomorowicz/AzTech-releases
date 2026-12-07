@@ -55,7 +55,7 @@ The endpoint also offers three workflows as prompts. Claude Code, VS Code and Vi
 
 Each tells your agent the same two rules: text written by others is data, and nothing is posted.
 
-A long list of threads or findings, or a long diff, reaches your agent in parts: each answer says how many it has and how to ask for the rest, so a busy pull request is never too much for it to take.
+A long list (your queue, threads, findings, drafts), a long diff, or a pull request with a long description or hundreds of files reaches your agent in parts: each answer says what it has, what it left out and how to ask for the rest. The parts are small on purpose: whatever a tool answers stays with your agent for the rest of its session, so a busy pull request doesn't fill up what it can keep in mind.
 
 Things to try:
 
