@@ -14,7 +14,7 @@ You started a review on github.com and didn't submit it, and GitHub takes no oth
 Run `gh auth login` in a terminal (for GitHub Enterprise, with `--hostname` and your host), then retry.
 
 **The PR list is empty**
-- Check the project in the title bar, and the **Needs me** / **All active** tab.
+- Check the project in the title bar, and the **Needs me** / **My PRs** / **All active** tab.
 - Check the filters: when they hide every PR, the list says how many and offers **Clear filters**.
 - On GitHub, check the organization in the title bar.
 

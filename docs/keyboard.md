@@ -29,10 +29,10 @@ In a dialog, <kbd>Esc</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd> work after you 
 
 | Keys | Does |
 |---|---|
-| <kbd>R</kbd> | Start a review |
+| <kbd>R</kbd> | Start a review; once the PR has new commits since its review, review what's new |
 | <kbd>Esc</kbd> | Closes what's open. Anything typed and not yet sent or saved (a comment, a reply, a question, an edit, a message) is asked about first; while a review runs, asks whether to stop it (the **Cancel** button stops it at once) |
-| <kbd>J</kbd> / <kbd>K</kbd> | Next / previous finding (with the findings list on screen) |
-| <kbd>A</kbd> / <kbd>E</kbd> / <kbd>D</kbd> | Keep / edit / dismiss the highlighted finding; after a dismiss, the next one is highlighted |
+| <kbd>J</kbd> / <kbd>K</kbd> | Next / previous finding (with the findings list on screen), or issue (in the **Verified** list) |
+| <kbd>A</kbd> / <kbd>E</kbd> / <kbd>D</kbd> | Keep / edit / dismiss the highlighted finding; after Keep, the next one you haven't decided on is highlighted, and after a dismiss the next one. <kbd>A</kbd> on a kept one puts it back to undecided |
 | <kbd>O</kbd> | Roll the finding up to one line, or open it (<kbd>Shift</kbd>+<kbd>O</kbd>: all of them) |
 | <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> | Layout: the diff, both side by side, the panel |
 | <kbd>F</kbd> | Show or hide the file list |
@@ -58,13 +58,15 @@ In a dialog, <kbd>Esc</kbd> and <kbd>Ctrl</kbd>+<kbd>Enter</kbd> work after you 
 
 <kbd>Ctrl</kbd>+<kbd>K</kbd>, then type. It finds PRs by title or number, repositories, projects, and actions such as:
 
+- Show my PRs, Show PRs that need my review, Show all active PRs
 - Run a review on this PR
-- Review & post kept comments…
+- Review & post kept comments… (with none kept: Post, vote or write a summary…)
 - Verify the findings of this PR…
 - Export this review to Markdown…
 - Export the combined report to Markdown… (with two or more agents' reviews)
 - Switch project…, Switch to GitHub / Azure DevOps
 - Review focus areas…
+- Your instructions for a repository…
 - Review a branch before its PR…
 - Saved replies…
 - Coding agents…

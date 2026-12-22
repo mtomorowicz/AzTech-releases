@@ -22,7 +22,7 @@ A review keeps what it was told, even if you change the areas later.
 
 **Your instructions for** *(the repository)*, in the review options, are added to every review of that repository: "We use MediatR: flag DbContext used directly in controllers. Ignore generated *.g.cs files."
 
-They're saved on your machine, for you.
+They're saved on your machine, for you. A review that followed them says **Your instructions** on its card. Settings → **Your instructions** lists every repository you have some for: click one to read and change it, or remove it with the bin, then **Save**.
 
 ## Take them to another computer, or share them
 
@@ -30,7 +30,7 @@ Settings → **Export…** (next to **Saved replies…**) saves your focus areas
 
 ## The team's rules: guidelines in the repository
 
-If the repository has a `CLAUDE.md`, `AGENTS.md` or `.github/copilot-instructions.md`, every review reads it, from the PR's **target** branch, along with what those import (`@path`) and the path-scoped instructions (`.github/instructions/*.instructions.md` by their `applyTo`, `.claude/rules/*.md` by their `paths`) that match the files the PR changes. That's the place for rules the whole team shares.
+If the repository has a `CLAUDE.md`, `AGENTS.md` or `.github/copilot-instructions.md`, every review reads it, from the PR's **target** branch, along with what those import (`@path`) and the path-scoped instructions (`.github/instructions/*.instructions.md` by their `applyTo`, `.claude/rules/*.md` by their `paths`) that match the files the PR changes. A `CLAUDE.md` or `AGENTS.md` in a folder of its own (a monorepo's package, say) is read when the PR changes something in that folder, and wins over the root's for the code there. That's the place for rules the whole team shares.
 
 ## Standing guidance: skills
 

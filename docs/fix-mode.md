@@ -2,7 +2,7 @@
 
 For your own PRs: an agent fixes what the review found, or what a reviewer asked for, in **your own clone** of the repository. You see every change, and you commit and push when you're happy.
 
-**Fix…** is in the header of PRs you created. It opens a window of its own. **Help**, in that window, opens this page.
+**Fix…** is in the header of PRs you created, on each finding of their reviews, and in <kbd>Ctrl</kbd>+<kbd>K</kbd> ("Fix this PR…"). It opens a window of its own. **Help**, in that window, opens this page.
 
 ## Set it up
 
@@ -22,7 +22,11 @@ For your own PRs: an agent fixes what the review found, or what a reviewer asked
 
 ## Tell it what to fix
 
-Write in the box at the bottom, like a chat: "fix the findings", "do what Tom asked in the comments", "the off-by-one in retry.ts". The agent knows the PR, the reviews' findings still to fix, the open comment threads, and your skills: the ones in its instructions, and the ones it can read when it needs one (the transcript says which, and **Read skill …** when it reads one; the title bar counts them).
+Write in the box at the bottom, like a chat: "fix the findings", "do what Tom asked in the comments", "the off-by-one in retry.ts". The agent knows the PR (its description, its linked work items, and the required builds that failed, with their first errors), the reviews' findings still to fix, the open comment threads, and your skills: the ones in its instructions, and the ones it can read when it needs one (the transcript says which, and **Read skill …** when it reads one; the title bar counts them).
+
+**From a finding**: **Fix…** on a finding of your own PR's review opens this window with a message about it in the box: what it says, where, and the suggested fix. **Fix the kept findings…**, under the findings, does it for those you kept and those you posted that aren't fixed yet. Nothing is sent until you send it: read it, take out what you don't want fixed, add what you like. With the window open already, the message goes into its box. Leave the line with a finding's title as it is: that's how the app tells the agent which finding you mean, and marks it **Fixed** when the agent says so.
+
+If you've run [Verify findings](reviews.md#verify-findings) and nothing has changed since, the agent is told what the check said of each finding: one that isn't an issue, or was fixed since, isn't fixed blindly.
 
 Sent here from [Answer your reviewers](comments.md#answer-your-reviewers), the threads to fix are your first message, ready in the box: the start screen shows it, and once you start, read it, change it if you like, and send it.
 
@@ -41,6 +45,10 @@ When it says it fixed what a comment thread asks, the session says which thread 
   - publishing packages (`npm publish`, say).
 
   The app recognizes these by the program a command starts. It doesn't stop everything that could do the same: a script, a test or another program can still reach the web, run git, or read and change files outside your folder. Allowing a build or the tests also runs code the agent may just have changed. Commands run as you, with your access, though they don't see your Azure DevOps and GitHub tokens (nor, with Claude, the key it signs in with). That's why they ask first: read each one before you allow it. Put on Controlled mode's list only commands you'd run yourself without reading them each time, and turn on **Full** only for work where you'd let the agent run commands on your computer unattended.
+
+**Somewhere else meanwhile?** When the session waits for you (a command to allow, a question, its turn over) and its window isn't in front, the bell and a Windows notification say so. Click it to go to the window. See [Notifications](notifications.md).
+
+What the session has cost so far is in its title bar, and it counts in [Usage and spend](reviews.md#usage-and-spend) and towards your monthly budget.
 
 Scrolled up? The button at the bottom (or <kbd>End</kbd>) goes back to the latest message.
 
@@ -70,7 +78,7 @@ A repository inside your folder (a folder with its own `.git`) is listed as one,
 
 Then:
 
-- **Commit…**: tick the files to commit: only those are committed, so one file on its own is fine. What the agent changed in this session, and what you staged in the window, is ticked at first. **All** and **None**, beside the count, tick or untick every file at once. Files that were already changed before the session started aren't, and say so: tick them if you want them in. One the agent changed too is ticked, and says it also has changes from before the session: yours go into the commit with the agent's. A message is suggested, and you can change it. The dialog shows the branch and commit your folder is on, and commits only on the PR's branch: if the folder was switched to another (in your editor, say), or a rebase or merge is under way, it says so and waits.
+- **Commit…**: tick the files to commit: only those are committed, so one file on its own is fine. What the agent changed in this session, and what you staged in the window, is ticked at first. **All** and **None**, beside the count, tick or untick every file at once. Files that were already changed before the session started aren't, and say so: tick them if you want them in. One the agent changed too is ticked, and says it also has changes from before the session: yours go into the commit with the agent's. A message is suggested, and you can change it: it names what the agent said it fixed since your last commit (one finding by its title; several counted, each on a line of its own), or, when it named nothing, what you asked for. The dialog shows the branch and commit your folder is on, and commits only on the PR's branch: if the folder was switched to another (in your editor, say), or a rebase or merge is under way, it says so and waits.
 - **Push…**: shows the commits and files that will be pushed, and pushes after you confirm, in the window and then in a second, smaller window that lists them again. It never force-pushes. It pushes to the remote whose push goes to the PR's repository. When there's nothing to push yet, the tab says why under the buttons.
 
 Both wait while the agent is working. The agent is refused `git commit` and `git push`: you commit and push, with these buttons. **Commit…** runs your repository's git hooks, without your Azure DevOps and GitHub tokens. A hook runs on the folder as it is now: one that lints or runs the tests runs what the agent changed, and a hook script your repository keeps (in `.husky`, say) may itself have changed. After a session in which the agent changed files, the dialog says so; it lists a hook script that has changes, to look at before you commit. Either way you can tick **Commit without running hooks**. **Push…** runs a pre-push hook, if your repository has one, as you: the confirmation says so.

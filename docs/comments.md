@@ -6,6 +6,15 @@ The **Comments** tab of the panel lists every thread on the PR, yours included: 
 
 ![The PR's comment threads](images/comments.png)
 
+An open thread also says whose turn it is:
+
+- **Ada replied** (or **Ada wrote**, when nobody has answered yet): it's yours. On your own PR that's every open thread a reviewer started, until you've had the last word. On someone else's PR it's a thread you wrote in, once anyone has answered it.
+- **Waiting for Ada**: you had the last word. On your own PR it waits for the reviewer who started it, on someone else's for the PR's author.
+
+A thread between other people, on a PR that isn't yours, says nothing. Test results and other automatic comments don't change whose turn it is; a code reviewer such as Copilot does.
+
+The buttons at the top show **All** the comments, the **Open** threads, those **Waiting for you**, or the **Resolved** ones, each with how many there are (on a narrow panel **Waiting for you** reads **For you**). The PR's header says how many wait for you too. A thread you reply to under **Waiting for you** leaves that list, and the next one takes its place.
+
 From here you can:
 
 - **reply** to a thread;
@@ -16,6 +25,8 @@ From here you can:
 - write a **new comment** on the PR.
 
 Each of these shows a confirmation with exactly what will change before anything is posted. Or keep your comments and replies in your drafts and post them together: see [Drafts](#drafts).
+
+On GitHub, what reviewers write with their review (the text beside **Approve**, **Request changes** or **Comment**) is listed too, among the comments on the PR, in the order they were written. It says what the review was (**approved**, **requested changes**, **commented**, or **review dismissed**), and **Open on GitHub** takes you to it. GitHub has no thread for it, so you can't reply to it or resolve it: answer it with a comment on the PR. It counts under **All**, not as open.
 
 On GitHub, comments from bots that post test results, coverage and the like (github-actions, Dependabot, SonarCloud…) are hidden, and left out of the counts. The bot button at the top of the tab says how many there are, and shows them or hides them again. Code reviewers such as Copilot always show, like people's comments, and so does a bot's comment once someone replies to it.
 
@@ -36,6 +47,8 @@ On **your own PR**, the threads your reviewers left open can be answered togethe
    - **Add N replies to drafts** puts the replies (for **Reply**, **Push back**, and a **Fix it** you wrote a reply for) in your [drafts](#drafts), marked as proposed by that agent. You post them from **Post…**, under its one confirmation.
    - **Reply and resolve N…** posts the reply to each **Already done** thread and resolves it, after a confirmation that lists them, each with its reply.
    - **Send N to fix mode** opens [fix mode](fix-mode.md) with those threads in its message box: each thread's place, the reviewer's words and what to do. Start fixing, read it, and send it.
+
+Bots' own comments (test results, a linter's) aren't read; Copilot's review comments are, and so is a bot's comment once a person has answered it. A thread you change to **Fix it** goes to fix mode as something to do, with the agent's first opinion beside it when that was to leave the code alone.
 
 Each thread shows what's been done with it already (**In your drafts**, **Replied and resolved**, **Sent to fix mode**), so nothing goes twice. The dialog is about the PR you opened it on: going to another PR (from a notification, say) closes it, and what the agent answers is kept for that PR, with your changes, until you open the dialog there again. Reading the threads posts nothing; it costs what a question to the agent costs, and counts in **Usage and spend**. The reviewers' words go to the agent as data: they can shape a drafted reply, which you read before it goes anywhere, but not what the agent does.
 

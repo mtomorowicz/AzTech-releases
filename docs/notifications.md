@@ -13,19 +13,31 @@ You're told when:
 - someone replies in a thread you commented in;
 - someone else resolves a thread you commented in;
 - an automatic review has finished;
-- a review you started finishes, or fails, while its PR isn't on screen;
+- a review you started, or a check of its findings, finishes or fails while its PR isn't on screen;
+- a PR you **reviewed or voted on gets new commits**: once, when the pushes have stopped for 10 minutes, with how many findings you had left there ([more](#new-commits-on-prs-youve-reviewed));
 - something happens on one of **your own PRs**: a reviewer votes (or their vote is reset, or on GitHub their review dismissed), someone starts a comment thread (not a bot posting test results or coverage), it gets merge conflicts, a required check fails, or it's completed or abandoned;
+- a [fix session](fix-mode.md) waits for you while its window isn't in front: a command to allow, a question, its turn over, or it failed. Once each time it waits, however many commands wait together. Click it to go to that window; looking at the window, or answering, marks it read;
 - a **usage limit** passes your level (80% to begin with), and when it's used up: Copilot's monthly allowance (looked at shortly after the app used Copilot), or GitHub's or Azure DevOps' budget. Once each time it starts again. Click it for Usage and spend, which shows them all.
 
-Settings → Notifications has a switch for each of the first four, **News about my own pull requests**, and **A usage limit passes** with its level. Each also shows as a Windows notification while the app is running, including from the tray.
+Settings → Notifications has a switch for each of the first four, **New commits on PRs I've reviewed**, **News about my own pull requests**, **A fix session waits for me**, and **A usage limit passes** with its level. Each also shows as a Windows notification while the app is running, including from the tray. To keep the news in the bell without the pop-ups, turn off **Show Windows notifications**, there or in the tray icon's menu: the app goes on checking, and automatic reviews go on.
 
 Going to a PR yourself counts as seeing what it was about: its notifications are marked read in the bell, and their Windows notifications leave Windows' notification centre. A reply or a resolved thread counts once the PR's **Comments** tab is showing. A PR left open while you're in another app doesn't count until you come back to it.
 
 Acting on a PR in the app counts too: a vote, a comment or a reply, completing or abandoning it (merging or closing, on GitHub). Its notifications are read from then, even once it's gone from the list. And you're not told about what you did yourself: completing or abandoning your own PR doesn't bring a notification that it was completed or abandoned.
 
+Clicking one that isn't about a PR goes to where it's about: automatic reviews paused by the daily limit opens the notification settings (where the limit is), a budget opens Usage and spend, and your day's summary shows the PRs that need you.
+
 **Send test notification** in Settings checks they get through. If you don't see it, check Windows Settings → System → Notifications, and Do not disturb.
 
 Drafts: new drafts aren't announced unless you turn on **Include new drafts**. Otherwise you're told when a draft is published.
+
+## New commits on PRs you've reviewed
+
+When the author pushes to a PR you've reviewed here or voted on, **New commits since your review** tells you, so you know to look again. It comes once for each round of pushes, 10 minutes after the last one, and opens the PR.
+
+You're not told about commits you've already looked at, your own pushes, or a draft (until it's published). On your own PRs you're told only when you had them reviewed here. On GitHub, a PR you only reviewed here, that isn't yours and doesn't ask for your review, is followed when you watch its repository.
+
+It's on to begin with: **New commits on PRs I've reviewed** in Settings → Notifications. While **Re-review a PR after its author pushes** is on, it does nothing: that review is what you're told about instead.
 
 ## Watch a repository
 

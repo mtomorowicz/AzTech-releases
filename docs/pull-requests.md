@@ -2,14 +2,15 @@
 
 ## The list
 
-The list on the left has two tabs:
+The list on the left has three tabs:
 
 - **Needs me**: PRs where you're a reviewer, whether you've voted yet or not. On GitHub: PRs asking for your review, plus the ones you've reviewed.
+- **My PRs**: the open PRs you created, drafts included.
 - **All active**: every active PR, drafts included, in all the project's repositories or the one you pick in the repository menu above the list (it says **All repos** until you pick one).
 
 The tab you're on and the repository you picked are kept when you restart the app. Each project keeps its own repository pick.
 
-Each row shows the title, repository, author, how long ago it was opened, a **Draft** badge, how many files it changes (amber from 50: a big PR; on GitHub, hover over it for the lines added and deleted), your vote, and the PR's builds (failed, building, queued or passed; dimmed when they ran on an earlier version). A **Reviewing** badge means an agent is on it now; **Reviewed** means it's been reviewed, with a dot when the author has pushed since.
+Each row shows the title, repository, author, how long ago it was opened, a **Draft** badge, how many files it changes (amber from 50: a big PR; on GitHub, hover over it for the lines added and deleted), your vote, and the PR's builds (failed, building, queued or passed; dimmed when they ran on an earlier version). A **Reviewing** badge means an agent is on it now; **Reviewed** means it's been reviewed, with a dot when the author has pushed since. **Reviewed · 4 open** says how many findings are left to go through, over each agent's latest review: the ones you haven't kept, dismissed, posted or marked fixed. The number follows as you decide, and goes once none is left.
 
 <kbd>Ctrl</kbd>+<kbd>B</kbd> collapses the list to a narrow rail that still marks failed and running builds. Drag the list's right edge to make it wider or narrower (double-click the edge for the default width).
 
@@ -18,13 +19,13 @@ Each row shows the title, repository, author, how long ago it was opened, a **Dr
 The filter button next to the repository menu filters by:
 
 - **your vote**: not voted, approved, waiting, rejected;
-- **AI review**: reviewed, not reviewed, new pushes since the review;
+- **AI review**: reviewed, not reviewed, findings to go through, new pushes since the review;
 - **status**: draft, published, conflicts, needs attention;
 - **build**: failing, running, passed, none;
 - **people**: created by me, I'm required, others approved or rejected;
 - **age** and **target branch**.
 
-Each option shows how many PRs it matches. Options in one group add to the list, and groups narrow it. <kbd>Alt</kbd>+click an option to leave those PRs out instead. The presets **To do**, **Failing builds** and **My PRs needing attention** are a click away, in the menu and in the row under the search box (where the last one is **My PRs to fix**).
+Each option shows how many PRs it matches. Options in one group add to the list, and groups narrow it. <kbd>Alt</kbd>+click an option to leave those PRs out instead. The presets **To do**, **Findings to go through**, **Failing builds** and **My PRs needing attention** are a click away, in the menu and in the row under the search box (where they're **Findings** and **My PRs to fix** for short). **My PRs to fix** takes you to **My PRs**, to the ones with a failing build, conflicts, or a reviewer who rejected it or is waiting for you.
 
 ![The filter menu over the PR list](images/filters.png)
 
@@ -33,6 +34,7 @@ You can type the same filters in the search box, with suggestions as you go:
 | Type | To see |
 |---|---|
 | `is:unvoted` | PRs you haven't voted on |
+| `is:findings` | PRs with review findings left to go through |
 | `is:failing` | PRs with a failing build |
 | `author:me` | your PRs |
 | `author:"Priya Raman"` | someone else's |
@@ -71,7 +73,7 @@ Once you have an Azure DevOps project and a GitHub organization, pick **Azure De
 
 ![The PR list with Azure DevOps and GitHub, a section each](images/both-providers.png)
 
-**Needs me**, **All active**, the filters and the search work across both, and the repository menu groups the repositories under each side. A PR you open uses its own provider's words and votes. Notifications and the morning summary cover both sides. When one side can't be read (signed out, say), its section says why, and the other one still shows. Pick **Azure DevOps** or **GitHub** in the menu to go back to one of them.
+**Needs me**, **My PRs**, **All active**, the filters and the search work across both, and the repository menu groups the repositories under each side. A PR you open uses its own provider's words and votes. Notifications and the morning summary cover both sides. When one side can't be read (signed out, say), its section says why, and the other one still shows. Pick **Azure DevOps** or **GitHub** in the menu to go back to one of them.
 
 Everything works the same on both, with GitHub's words for things:
 
@@ -88,7 +90,7 @@ The app uses your GitHub CLI sign-in (`gh auth login`). For GitHub Enterprise, s
 
 ### The header
 
-The header has the PR's title, branches, author and reviewers with their votes, and its builds. Once the PR is completed or abandoned, by you or by anyone else, a **Completed** or **Abandoned** badge (**Merged** or **Closed** on GitHub) says so beside its number, with when in its tooltip, and the buttons that no longer apply (the vote, **Complete…**, **Fix…**) go; the diff and the comments stay readable.
+The header has the PR's title, branches, author and reviewers with their votes, and its builds. On GitHub, a reviewer without a vote says **commented** when their review only had comments, or **waiting** when they were asked for another review since their last one. Once the PR is completed or abandoned, by you or by anyone else, a **Completed** or **Abandoned** badge (**Merged** or **Closed** on GitHub) says so beside its number, with when in its tooltip, and the buttons that no longer apply (the vote, **Complete…**, **Fix…**) go; the diff and the comments stay readable.
 
 - Click the **source branch** to copy its name.
 - Click a **build** to see its pipeline run: where it stopped, its first errors, and a link to it.

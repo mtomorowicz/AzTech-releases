@@ -7,7 +7,7 @@
 
 Everything else works as on Azure DevOps: the list, filters, reviews, questions, comments and fix mode. A few things follow GitHub's ways:
 
-- **Needs me** is PRs asking for your review, plus the ones you've reviewed.
+- **Needs me** is PRs asking for your review, plus the ones you've reviewed. **My PRs** is the open ones you created.
 - **Votes** are GitHub reviews: **Approve**, or **Request changes**. GitHub needs a comment with a request for changes, so the app adds one ("Requesting changes: see my comments on the diff."), and the confirmation shows it. GitHub doesn't let you review your own PR, so you can't vote on it.
 - **Builds** are GitHub's checks, with the required ones marked. Click one for its first failures.
 - **Posting a review's findings** creates one GitHub review with a comment on each line.
